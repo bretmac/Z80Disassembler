@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ncrunchsolution.user
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Test results and coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# IDE and local tooling
+.vscode/
+.idea/
+_ReSharper*/
+
+# Operating system files
+.DS_Store
+Thumbs.db
